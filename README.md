@@ -4,11 +4,7 @@ Fitness App is a Flutter UI demo for browsing healthy meals, diet recommendation
 
 ## Screenshots
 
-Add your app screenshot here once the PNG is available in the repo.
-
-```md
-![Home page](path/to/your/screenshot.png)
-```
+![Home page](image/Screenshot_1783681359.png)
 
 ## Features
 
